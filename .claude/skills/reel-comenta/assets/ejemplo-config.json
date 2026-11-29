@@ -249,8 +249,8 @@
     "dm_apertura": "¡Hola! · Hola! 👋\nAquí tienes la guía PAELLA. ¿En qué idioma la quieres?\nAcí tens la guia PAELLA. En quin idioma la vols?",
     "dm_botones": ["Castellano", "Valencià"],
     "dm": {
-      "es": {"texto": "¡Perfecto! Aquí la tienes: los seis prompts, la voz en off y los trucos para que te salga a la primera. Si haces tu versión, etiquétame 👀", "boton": "Abrir la guía"},
-      "va": {"texto": "Perfecte! Ací la tens: els sis prompts, la veu en off i els trucs perquè t'isca a la primera. Si en fas la teua versió, etiqueta'm 👀", "boton": "Obrir la guia"}
+      "es": {"texto": "¡Perfecto! Aquí la tienes: los siete prompts, la voz en off y los trucos para que te salga a la primera. Si haces tu versión, etiquétame 👀", "boton": "Abrir la guía"},
+      "va": {"texto": "Perfecte! Ací la tens: els set prompts, la veu en off i els trucs perquè t'isca a la primera. Si en fas la teua versió, etiqueta'm 👀", "boton": "Obrir la guia"}
     }
   }
 }
